@@ -1,0 +1,15 @@
+{
+  "app_name": "Taskat",
+  "add_task": "Add New Task",
+  "update_task": "Update Task",
+  "task_title": "Task Title",
+  "task_description": "Task Description",
+  "save": "Save Task",
+  "update": "Update Task",
+  "no_tasks": "No Tasks Yet",
+  "first_task": "Tap + to create your first task",
+  "delete": "Delete",
+  "edit": "Edit",
+  "fill_fields": "Please fill all fields",
+  "deleted": "Task Deleted"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849997196097",
+    "project_id": "taskat-a4cd6",
+    "storage_bucket": "taskat-a4cd6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849997196097:android:ba2b8647a27b4f140c8fc0",
+        "android_client_info": {
+          "package_name": "com.example.taskat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYqjeQNXypXXvlxJ85U4LlosqsQM7puJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

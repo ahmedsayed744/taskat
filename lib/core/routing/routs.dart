@@ -1,0 +1,6 @@
+class Routs {
+    static const String splashScreen="/";
+    static const String loginScreen="/login";
+    static const String signupScreen="/signup";
+    static const String homeScreen="/homeScreen";
+}
